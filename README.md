@@ -2,7 +2,7 @@
 
 This project contains Ansible automation to grant a user **execute** access to one or more Red Hat Ansible Automation Platform (AAP) job templates.
 
-It uses the `awx.awx.role` module to assign the `execute` role to a target user for the specified template(s).
+It uses the `ansible.controller.role` module to assign the `execute` role to a target user for the specified template(s).
 
 ## What This Code Does
 
